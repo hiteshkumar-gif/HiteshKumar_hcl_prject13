@@ -1,0 +1,15 @@
+{
+  "allow_localhost": true,
+  "allow_private_rfc1918": true,
+  "explicit_allowed_targets": [
+    "127.0.0.1",
+    "::1",
+    "192.168.56.0/24",
+    "10.0.2.0/24"
+  ],
+  "blocked_public_by_default": true,
+  "scan_timeout_seconds": 120,
+  "max_targets_per_scan": 64,
+  "default_scan_profile": "basic"
+}
+
